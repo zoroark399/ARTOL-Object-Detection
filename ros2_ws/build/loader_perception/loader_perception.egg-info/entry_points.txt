@@ -1,0 +1,4 @@
+[console_scripts]
+edge_detector_node = loader_perception.edge_detector_node:main
+loader_vision_node = loader_perception.loader_vision_node:main
+mock_camera_publisher = loader_perception.mock_camera_publisher:main

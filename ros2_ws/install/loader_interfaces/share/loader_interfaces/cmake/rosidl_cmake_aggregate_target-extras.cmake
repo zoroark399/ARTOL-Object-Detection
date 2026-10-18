@@ -1,0 +1,1 @@
+/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/rosidl_cmake/rosidl_cmake_aggregate_target-extras.cmake

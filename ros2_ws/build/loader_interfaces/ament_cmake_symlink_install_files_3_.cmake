@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces" FILES "/opt/ros/lyrical/lib/python3.14/site-packages/ament_package/template/environment_hook/library_path.sh" "DESTINATION" "share/loader_interfaces/environment")

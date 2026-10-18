@@ -1,0 +1,12 @@
+{
+  "package_name": "loader_interfaces",
+  "output_dir": "/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/rosidl_generator_type_description/loader_interfaces",
+  "idl_tuples": [
+    "/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/rosidl_adapter/loader_interfaces:msg/TargetDetection.idl",
+    "/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/rosidl_adapter/loader_interfaces:msg/TargetDetectionArray.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/lyrical/share/std_msgs/",
+    "builtin_interfaces:/opt/ros/lyrical/share/builtin_interfaces/"
+  ]
+}

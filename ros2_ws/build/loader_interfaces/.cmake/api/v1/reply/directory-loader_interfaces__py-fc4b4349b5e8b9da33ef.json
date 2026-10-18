@@ -1,0 +1,19 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "loader_interfaces__py",
+		"source" : "/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/loader_interfaces__py"
+	}
+}

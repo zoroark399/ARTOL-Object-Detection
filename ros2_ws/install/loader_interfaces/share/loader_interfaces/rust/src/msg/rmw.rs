@@ -1,0 +1,1 @@
+/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/rosidl_generator_rs/loader_interfaces/rust/src/msg/rmw.rs

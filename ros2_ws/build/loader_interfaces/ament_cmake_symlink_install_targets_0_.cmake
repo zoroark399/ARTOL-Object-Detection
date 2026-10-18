@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so" "TARGETS" "loader_interfaces_s__rosidl_typesupport_fastrtps_c" "DESTINATION" "lib/python3.14/site-packages/loader_interfaces")

@@ -1,0 +1,30 @@
+/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running develop
+running egg_info
+creating loader_perception.egg-info
+writing loader_perception.egg-info/PKG-INFO
+writing dependency_links to loader_perception.egg-info/dependency_links.txt
+writing entry points to loader_perception.egg-info/entry_points.txt
+writing requirements to loader_perception.egg-info/requires.txt
+writing top-level names to loader_perception.egg-info/top_level.txt
+writing manifest file 'loader_perception.egg-info/SOURCES.txt'
+reading manifest file 'loader_perception.egg-info/SOURCES.txt'
+writing manifest file 'loader_perception.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/python3.14/site-packages/loader-perception.egg-link (link to .)
+Installing edge_detector_node script to /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/loader_perception
+Installing loader_vision_node script to /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/loader_perception
+Installing mock_camera_publisher script to /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/loader_perception
+
+Installed /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception
+running symlink_data
+creating /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/ament_index/resource_index/packages
+symbolically linking /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/resource/loader_perception -> /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/ament_index/resource_index/packages
+symbolically linking /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/package.xml -> /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception
+creating /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception/launch
+symbolically linking /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/launch/perception_pipeline.launch.py -> /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception/launch
+creating /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception/config
+symbolically linking /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/config/perception_params.yaml -> /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception/config
+creating /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception/scripts
+symbolically linking /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/scripts/export_tensorrt.py -> /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/share/loader_perception/scripts

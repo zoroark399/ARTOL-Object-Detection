@@ -1,0 +1,39 @@
+# Perception & Reflex Safety Parameters for Autonomous Bulk Storage Loader
+# Target: NVIDIA Jetson Xavier NX / ROS 2 Foxy / Ubuntu 20.04
+
+loader_vision_node:
+  ros__parameters:
+    color_topic: "/camera/color/image_raw"
+    depth_topic: "/camera/aligned_depth_to_color/image_raw"
+    detections_topic: "/perception/detections"
+    debug_image_topic: "/perception/debug_image"
+    engine_path: "/home/ongasp/models/yolov8n.engine"
+    conf_threshold: 0.60
+    iou_threshold: 0.45
+    use_gpu_depth: true
+    sync_queue_size: 10
+    sync_slop: 0.05
+    publish_debug_image: true
+
+edge_detector_node:
+  ros__parameters:
+    depth_topic: "/camera/aligned_depth_to_color/image_raw"
+    edge_topic: "/safety/edge_detected"
+    distance_topic: "/safety/ground_distance"
+    debug_image_topic: "/safety/edge_debug_image"
+    publish_debug_image: true
+
+    # Ground corridor in front of tracks (normalized coordinates)
+    roi_x_min: 0.30
+    roi_x_max: 0.70
+    roi_y_min: 0.65
+    roi_y_max: 0.90
+
+    # Safety thresholds (in meters)
+    nominal_ground_distance: 1.20
+    auto_calibrate: true
+    calibration_frames: 30
+    pit_delta_threshold: 0.25        # Depth increase > 0.25m triggers pit reflex
+    obstacle_delta_threshold: 0.30   # Depth decrease > 0.30m triggers obstacle reflex
+    min_valid_ground_ratio: 0.20     # Drop below 20% valid pixels triggers cliff reflex
+    consecutive_triggers: 2          # Require 2 consecutive frames to prevent jitter

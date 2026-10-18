@@ -1,0 +1,409 @@
+[0.000000] (-) TimerEvent: {}
+[0.000146] (loader_interfaces) JobQueued: {'identifier': 'loader_interfaces', 'dependencies': OrderedDict()}
+[0.000486] (loader_interfaces) JobStarted: {'identifier': 'loader_interfaces'}
+[0.020319] (loader_interfaces) JobProgress: {'identifier': 'loader_interfaces', 'progress': 'cmake'}
+[0.020891] (loader_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces'], 'cwd': '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', 'env': OrderedDict({'VSCODE_CWD': '/home/ongasp', 'KDE_FULL_SESSION': 'true', 'SNAP_INSTANCE_KEY': '', 'USER': 'ongasp', 'PAM_KWALLET5_LOGIN': '/run/user/1000/kwallet5.socket', 'SNAP_COMMON': '/var/snap/antigravity-ide-snap/common', 'ANTIGRAVITY_SOURCE_METADATA': '{"tool":{"conversationId":"1f67f2f9-a85d-461c-a9dc-8d1b32dca2c0","stepIndex":55,"toolCall":{"id":"call_1044952","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"bash -c \'source /opt/ros/lyrical/setup.bash \\\\u0026\\\\u0026 cd \\\\\\"/home/ongasp/Desktop/Object Detection/ros2_ws\\\\\\" \\\\u0026\\\\u0026 colcon build --packages-select loader_interfaces\'\\",\\"Cwd\\":\\"/home/ongasp/Desktop/Object Detection/ros2_ws\\",\\"WaitMsBeforeAsync\\":10000,\\"toolAction\\":\\"Building loader_interfaces package\\",\\"toolSummary\\":\\"Build loader_interfaces with colcon\\"}","thinkingSignature":"EqsCCqgCAWkUfRM3N4ePpl0r7l45qBzDQoPcUVxJ37gq4uVMXO2FWQidT7ON3bDWOrKRXIKEb+MCK6hUy9vTocN9KHn3efLy1/c5k1tUMr/RTVcjuVIhDKWT7OeuhjTJvN0sM+On0pjig5GSAnvzmYte0kv4TOB2N/Rp6cbpp9FWC/bIcpXtUdhce8td7Dl3uGlWw/JwEdq9ZqVoWmHE8Ib6dA6xxB65KWLU/TdIsMNXBATB0zNCzLI2i8ehQA53hy6JzDLAWlvCbf5Uxi2Hj5TUv2jnEwcA4JAVERuw8KsNKLp26cnALKie1PFTmsWnqEoxMTiqRWWQlzziNoJYl4OGUCBLL/J7uI/k/gyMu5s8I1onVFm1hA0zfvZDbtFLOVHe+o0M00/lJ+/u660=","originalName":"run_command"}}}', 'LC_TIME': 'en_CA.UTF-8', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-ca","resolvedLanguage":"en","defaultMessagesFile":"/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'wayland', 'ANTIGRAVITY_AGENTAPI_EXE': '/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app/extensions/antigravity/bin/language_server_linux_x64', 'SNAP_UID': '1000', 'QT_WAYLAND_RECONNECT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ongasp', 'CHROME_DESKTOP': 'antigravity-ide.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'KDE_APPLICATIONS_AS_SCOPE': '1', 'OLDPWD': '/home/ongasp/Desktop/Object Detection/ros2_ws', 'DESKTOP_SESSION': 'plasma', 'SNAP_USER_DATA': '/home/ongasp/snap/antigravity-ide-snap/6', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-0490ff41-1.10-main.sock', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_RC_FILES': '/etc/gtk/gtkrc:/home/ongasp/.gtkrc:/home/ongasp/.config/gtkrc', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'KDE_SESSION_VERSION': '6', 'PAGER': 'cat', 'LC_MONETARY': 'en_CA.UTF-8', 'MANAGERPID': '1774', 'ANTIGRAVITY_SAFECLIS_SOURCE': '/home/ongasp/.gemini/antigravity-ide/bin/safeclis/src', 'SYSTEMD_EXEC_PID': '2223', 'SSH_ASKPASS': '/usr/bin/ksshaskpass', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '6', 'ANTIGRAVITY_AGENT': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'XKB_DEFAULT_LAYOUT': 'us', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ongasp', 'SNAP_CONTEXT': 'rqC28_xfMbxxoxGu-pf6ceXeCVmr3NfYmnNoG7mCN-G3IoZK6WsD', 'MANAGERPIDFDID': '12447', 'JOURNAL_STREAM': '10:24970', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/plasma-plasmashell.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '2.5.5', 'TERM': 'dumb', 'XDG_SESSION_ID': '5', 'SNAP_INSTANCE_NAME': 'antigravity-ide-snap', 'FC_FONTATIONS': '1', 'GTK2_RC_FILES': '/etc/gtk-2.0/gtkrc:/home/ongasp/.gtkrc-2.0:/home/ongasp/.config/gtkrc-2.0', 'ANTIGRAVITY_LS_VERSION': 'ide-2.4.5', 'ANTIGRAVITY_EDITOR_APP_ROOT': '/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app', 'PATH': '/opt/ros/lyrical/bin:/home/ongasp/.gemini/antigravity-ide/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/kdep03:@/tmp/.ICE-unix/2185,unix/kdep03:/tmp/.ICE-unix/2185', 'INVOCATION_ID': '7664c59045da4c63b8f0f4aad18dc870', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session1', 'XDG_MENU_PREFIX': 'plasma-', 'LC_ADDRESS': 'en_CA.UTF-8', 'BAMF_DESKTOP_FILE_HINT': '/snap/antigravity-ide-snap/6/meta/gui/antigravity-ide.desktop', 'XKB_DEFAULT_MODEL': 'pc105', 'SNAP_DATA': '/var/snap/antigravity-ide-snap/6', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'ICEAUTHORITY': '/run/user/1000/iceauth_HxuJGA', 'SSH_ASKPASS_REQUIRE': 'prefer', 'DISPLAY': ':0', 'LANG': 'en_CA.UTF-8', 'XDG_CURRENT_DESKTOP': 'KDE', 'ANTIGRAVITY_CONVERSATION_ID': '1f67f2f9-a85d-461c-a9dc-8d1b32dca2c0', 'LC_TELEPHONE': 'en_CA.UTF-8', 'XDG_SESSION_DESKTOP': 'KDE', 'XAUTHORITY': '/run/user/1000/xauth_BZWgkM', 'SNAP_USER_COMMON': '/home/ongasp/snap/antigravity-ide-snap/common', 'SSH_AUTH_SOCK': '/run/user/1000/openssh_agent', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'SNAP_COOKIE': 'rqC28_xfMbxxoxGu-pf6ceXeCVmr3NfYmnNoG7mCN-G3IoZK6WsD', 'SHELL': '/bin/bash', 'ANTIGRAVITY_LS_ADDRESS': 'localhost:34823', 'LC_NAME': 'en_CA.UTF-8', 'QT_ACCESSIBILITY': '1', 'SNAP_REEXEC': '', '_JAVA_AWT_WM_NONREPARENTING': '1', 'SNAP_NAME': 'antigravity-ide-snap', 'LC_MEASUREMENT': 'en_CA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'en_CA.UTF-8', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'XDG_VTNR': '2', 'ANTIGRAVITY_TRAJECTORY_ID': '77d17c8e-c1ca-4d7a-8051-02df52c8d267', 'PWD': '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/home/ongasp/.config/kdedefaults:/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings', 'SNAP_REAL_HOME': '/home/ongasp', 'VSCODE_CODE_CACHE_PATH': '/home/ongasp/.config/Antigravity IDE/CachedData/ecfbad74d93962fc8ca485d93ab9b4f3d4cb6cf8', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SNAP_EUID': '1000', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'SNAP': '/snap/antigravity-ide-snap/6', 'LC_NUMERIC': 'en_CA.UTF-8', 'LC_PAPER': 'en_CA.UTF-8', 'KDE_SESSION_UID': '1000', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ANTIGRAVITY_CSRF_TOKEN': '8b7cfd38-01c3-40f8-9b89-9b0f19997ec9', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical', 'VSCODE_PID': '7351'}), 'shell': False}
+[0.077308] (loader_interfaces) StderrLine: {'line': b'CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.077569] (loader_interfaces) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.077704] (loader_interfaces) StderrLine: {'line': b'  CMake.\n'}
+[0.077824] (loader_interfaces) StderrLine: {'line': b'\n'}
+[0.077940] (loader_interfaces) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.078055] (loader_interfaces) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.078189] (loader_interfaces) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.078321] (loader_interfaces) StderrLine: {'line': b'\n'}
+[0.078451] (loader_interfaces) StderrLine: {'line': b'\n'}
+[0.099569] (-) TimerEvent: {}
+[0.199845] (-) TimerEvent: {}
+[0.205518] (loader_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 15.2.0\n'}
+[0.299974] (-) TimerEvent: {}
+[0.400216] (-) TimerEvent: {}
+[0.430082] (loader_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 15.2.0\n'}
+[0.448418] (loader_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.500477] (-) TimerEvent: {}
+[0.594813] (loader_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.600555] (-) TimerEvent: {}
+[0.625354] (loader_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.626302] (loader_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.627079] (loader_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.650067] (loader_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.700648] (-) TimerEvent: {}
+[0.774602] (loader_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.796652] (loader_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.797040] (loader_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.797944] (loader_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.800733] (-) TimerEvent: {}
+[0.827660] (loader_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)\n'}
+[0.901500] (-) TimerEvent: {}
+[1.001933] (-) TimerEvent: {}
+[1.102192] (-) TimerEvent: {}
+[1.202488] (-) TimerEvent: {}
+[1.302727] (-) TimerEvent: {}
+[1.304332] (loader_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 5.9.3 (/opt/ros/lyrical/share/std_msgs/cmake)\n'}
+[1.388145] (loader_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)\n'}
+[1.402846] (-) TimerEvent: {}
+[1.409068] (loader_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)\n'}
+[1.451295] (loader_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.483329] (loader_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.502971] (-) TimerEvent: {}
+[1.548826] (loader_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)\n'}
+[1.578152] (loader_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 5.2.1 (/opt/ros/lyrical/share/rosidl_adapter/cmake)\n'}
+[1.603088] (-) TimerEvent: {}
+[1.703310] (-) TimerEvent: {}
+[1.745924] (loader_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter\n'}
+[1.803413] (-) TimerEvent: {}
+[1.903687] (-) TimerEvent: {}
+[2.003973] (-) TimerEvent: {}
+[2.104243] (-) TimerEvent: {}
+[2.204476] (-) TimerEvent: {}
+[2.304708] (-) TimerEvent: {}
+[2.404953] (-) TimerEvent: {}
+[2.505206] (-) TimerEvent: {}
+[2.605489] (-) TimerEvent: {}
+[2.705749] (-) TimerEvent: {}
+[2.806024] (-) TimerEvent: {}
+[2.906332] (-) TimerEvent: {}
+[3.006578] (-) TimerEvent: {}
+[3.106840] (-) TimerEvent: {}
+[3.208611] (-) TimerEvent: {}
+[3.308886] (-) TimerEvent: {}
+[3.326838] (loader_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.408974] (-) TimerEvent: {}
+[3.509218] (-) TimerEvent: {}
+[3.609503] (-) TimerEvent: {}
+[3.709761] (-) TimerEvent: {}
+[3.718564] (loader_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.809856] (-) TimerEvent: {}
+[3.910242] (-) TimerEvent: {}
+[4.010556] (-) TimerEvent: {}
+[4.111442] (-) TimerEvent: {}
+[4.211837] (-) TimerEvent: {}
+[4.312472] (-) TimerEvent: {}
+[4.394239] (loader_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed\n'}
+[4.412557] (-) TimerEvent: {}
+[4.479819] (loader_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter\n'}
+[4.506978] (loader_interfaces) StdoutLine: {'line': b'-- Configuring done (4.4s)\n'}
+[4.512683] (-) TimerEvent: {}
+[4.597414] (loader_interfaces) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[4.612778] (-) TimerEvent: {}
+[4.633628] (loader_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces\n'}
+[4.646461] (loader_interfaces) CommandEnded: {'returncode': 0}
+[4.647526] (loader_interfaces) JobProgress: {'identifier': 'loader_interfaces', 'progress': 'build'}
+[4.648144] (loader_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', 'env': OrderedDict({'VSCODE_CWD': '/home/ongasp', 'KDE_FULL_SESSION': 'true', 'SNAP_INSTANCE_KEY': '', 'USER': 'ongasp', 'PAM_KWALLET5_LOGIN': '/run/user/1000/kwallet5.socket', 'SNAP_COMMON': '/var/snap/antigravity-ide-snap/common', 'ANTIGRAVITY_SOURCE_METADATA': '{"tool":{"conversationId":"1f67f2f9-a85d-461c-a9dc-8d1b32dca2c0","stepIndex":55,"toolCall":{"id":"call_1044952","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"bash -c \'source /opt/ros/lyrical/setup.bash \\\\u0026\\\\u0026 cd \\\\\\"/home/ongasp/Desktop/Object Detection/ros2_ws\\\\\\" \\\\u0026\\\\u0026 colcon build --packages-select loader_interfaces\'\\",\\"Cwd\\":\\"/home/ongasp/Desktop/Object Detection/ros2_ws\\",\\"WaitMsBeforeAsync\\":10000,\\"toolAction\\":\\"Building loader_interfaces package\\",\\"toolSummary\\":\\"Build loader_interfaces with colcon\\"}","thinkingSignature":"EqsCCqgCAWkUfRM3N4ePpl0r7l45qBzDQoPcUVxJ37gq4uVMXO2FWQidT7ON3bDWOrKRXIKEb+MCK6hUy9vTocN9KHn3efLy1/c5k1tUMr/RTVcjuVIhDKWT7OeuhjTJvN0sM+On0pjig5GSAnvzmYte0kv4TOB2N/Rp6cbpp9FWC/bIcpXtUdhce8td7Dl3uGlWw/JwEdq9ZqVoWmHE8Ib6dA6xxB65KWLU/TdIsMNXBATB0zNCzLI2i8ehQA53hy6JzDLAWlvCbf5Uxi2Hj5TUv2jnEwcA4JAVERuw8KsNKLp26cnALKie1PFTmsWnqEoxMTiqRWWQlzziNoJYl4OGUCBLL/J7uI/k/gyMu5s8I1onVFm1hA0zfvZDbtFLOVHe+o0M00/lJ+/u660=","originalName":"run_command"}}}', 'LC_TIME': 'en_CA.UTF-8', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-ca","resolvedLanguage":"en","defaultMessagesFile":"/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'wayland', 'ANTIGRAVITY_AGENTAPI_EXE': '/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app/extensions/antigravity/bin/language_server_linux_x64', 'SNAP_UID': '1000', 'QT_WAYLAND_RECONNECT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ongasp', 'CHROME_DESKTOP': 'antigravity-ide.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'KDE_APPLICATIONS_AS_SCOPE': '1', 'OLDPWD': '/home/ongasp/Desktop/Object Detection/ros2_ws', 'DESKTOP_SESSION': 'plasma', 'SNAP_USER_DATA': '/home/ongasp/snap/antigravity-ide-snap/6', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-0490ff41-1.10-main.sock', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_RC_FILES': '/etc/gtk/gtkrc:/home/ongasp/.gtkrc:/home/ongasp/.config/gtkrc', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'KDE_SESSION_VERSION': '6', 'PAGER': 'cat', 'LC_MONETARY': 'en_CA.UTF-8', 'MANAGERPID': '1774', 'ANTIGRAVITY_SAFECLIS_SOURCE': '/home/ongasp/.gemini/antigravity-ide/bin/safeclis/src', 'SYSTEMD_EXEC_PID': '2223', 'SSH_ASKPASS': '/usr/bin/ksshaskpass', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '6', 'ANTIGRAVITY_AGENT': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'XKB_DEFAULT_LAYOUT': 'us', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ongasp', 'SNAP_CONTEXT': 'rqC28_xfMbxxoxGu-pf6ceXeCVmr3NfYmnNoG7mCN-G3IoZK6WsD', 'MANAGERPIDFDID': '12447', 'JOURNAL_STREAM': '10:24970', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/plasma-plasmashell.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '2.5.5', 'TERM': 'dumb', 'XDG_SESSION_ID': '5', 'SNAP_INSTANCE_NAME': 'antigravity-ide-snap', 'FC_FONTATIONS': '1', 'GTK2_RC_FILES': '/etc/gtk-2.0/gtkrc:/home/ongasp/.gtkrc-2.0:/home/ongasp/.config/gtkrc-2.0', 'ANTIGRAVITY_LS_VERSION': 'ide-2.4.5', 'ANTIGRAVITY_EDITOR_APP_ROOT': '/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app', 'PATH': '/opt/ros/lyrical/bin:/home/ongasp/.gemini/antigravity-ide/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/kdep03:@/tmp/.ICE-unix/2185,unix/kdep03:/tmp/.ICE-unix/2185', 'INVOCATION_ID': '7664c59045da4c63b8f0f4aad18dc870', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session1', 'XDG_MENU_PREFIX': 'plasma-', 'LC_ADDRESS': 'en_CA.UTF-8', 'BAMF_DESKTOP_FILE_HINT': '/snap/antigravity-ide-snap/6/meta/gui/antigravity-ide.desktop', 'XKB_DEFAULT_MODEL': 'pc105', 'SNAP_DATA': '/var/snap/antigravity-ide-snap/6', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'ICEAUTHORITY': '/run/user/1000/iceauth_HxuJGA', 'SSH_ASKPASS_REQUIRE': 'prefer', 'DISPLAY': ':0', 'LANG': 'en_CA.UTF-8', 'XDG_CURRENT_DESKTOP': 'KDE', 'ANTIGRAVITY_CONVERSATION_ID': '1f67f2f9-a85d-461c-a9dc-8d1b32dca2c0', 'LC_TELEPHONE': 'en_CA.UTF-8', 'XDG_SESSION_DESKTOP': 'KDE', 'XAUTHORITY': '/run/user/1000/xauth_BZWgkM', 'SNAP_USER_COMMON': '/home/ongasp/snap/antigravity-ide-snap/common', 'SSH_AUTH_SOCK': '/run/user/1000/openssh_agent', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'SNAP_COOKIE': 'rqC28_xfMbxxoxGu-pf6ceXeCVmr3NfYmnNoG7mCN-G3IoZK6WsD', 'SHELL': '/bin/bash', 'ANTIGRAVITY_LS_ADDRESS': 'localhost:34823', 'LC_NAME': 'en_CA.UTF-8', 'QT_ACCESSIBILITY': '1', 'SNAP_REEXEC': '', '_JAVA_AWT_WM_NONREPARENTING': '1', 'SNAP_NAME': 'antigravity-ide-snap', 'LC_MEASUREMENT': 'en_CA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'en_CA.UTF-8', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'XDG_VTNR': '2', 'ANTIGRAVITY_TRAJECTORY_ID': '77d17c8e-c1ca-4d7a-8051-02df52c8d267', 'PWD': '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/home/ongasp/.config/kdedefaults:/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings', 'SNAP_REAL_HOME': '/home/ongasp', 'VSCODE_CODE_CACHE_PATH': '/home/ongasp/.config/Antigravity IDE/CachedData/ecfbad74d93962fc8ca485d93ab9b4f3d4cb6cf8', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SNAP_EUID': '1000', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'SNAP': '/snap/antigravity-ide-snap/6', 'LC_NUMERIC': 'en_CA.UTF-8', 'LC_PAPER': 'en_CA.UTF-8', 'KDE_SESSION_UID': '1000', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ANTIGRAVITY_CSRF_TOKEN': '8b7cfd38-01c3-40f8-9b89-9b0f19997ec9', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical', 'VSCODE_PID': '7351'}), 'shell': False}
+[4.712892] (-) TimerEvent: {}
+[4.714530] (loader_interfaces) StdoutLine: {'line': b'[  2%] \x1b[1m\x1b[34mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[4.716249] (loader_interfaces) StdoutLine: {'line': b'[  4%] \x1b[1m\x1b[34mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[4.813009] (-) TimerEvent: {}
+[4.913273] (-) TimerEvent: {}
+[5.013601] (-) TimerEvent: {}
+[5.091815] (loader_interfaces) StdoutLine: {'line': b'[  4%] Built target loader_interfaces__rosidl_generator_type_description\n'}
+[5.109369] (loader_interfaces) StdoutLine: {'line': b'[  6%] \x1b[1m\x1b[34mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.113726] (-) TimerEvent: {}
+[5.129149] (loader_interfaces) StdoutLine: {'line': b'[  8%] \x1b[1m\x1b[34mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.136655] (loader_interfaces) StdoutLine: {'line': b'[  8%] Built target loader_interfaces__rs\n'}
+[5.213909] (-) TimerEvent: {}
+[5.314137] (-) TimerEvent: {}
+[5.414384] (-) TimerEvent: {}
+[5.514657] (-) TimerEvent: {}
+[5.614982] (-) TimerEvent: {}
+[5.669358] (loader_interfaces) StdoutLine: {'line': b'[  8%] Built target loader_interfaces__cpp\n'}
+[5.715075] (-) TimerEvent: {}
+[5.746627] (loader_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection_array__type_support.c.o\x1b[0m\n'}
+[5.747049] (loader_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection_array__functions.c.o\x1b[0m\n'}
+[5.747683] (loader_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection__functions.c.o\x1b[0m\n'}
+[5.748163] (loader_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection__description.c.o\x1b[0m\n'}
+[5.749684] (loader_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection__type_support.c.o\x1b[0m\n'}
+[5.750016] (loader_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection_array__description.c.o\x1b[0m\n'}
+[5.815167] (-) TimerEvent: {}
+[5.852713] (loader_interfaces) StdoutLine: {'line': b'[ 24%] \x1b[1m\x1b[32mLinking C shared library libloader_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[5.904767] (loader_interfaces) StdoutLine: {'line': b'[ 24%] Built target loader_interfaces__rosidl_generator_c\n'}
+[5.915267] (-) TimerEvent: {}
+[5.919621] (loader_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[1m\x1b[34mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.919879] (loader_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[1m\x1b[34mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.920250] (loader_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[1m\x1b[34mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.923927] (loader_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[1m\x1b[34mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[5.925011] (loader_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[1m\x1b[34mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.015366] (-) TimerEvent: {}
+[6.116440] (-) TimerEvent: {}
+[6.216741] (-) TimerEvent: {}
+[6.318198] (-) TimerEvent: {}
+[6.352542] (loader_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/loader_interfaces/msg/target_detection__type_support.cpp.o\x1b[0m\n'}
+[6.410201] (loader_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/loader_interfaces/msg/target_detection__type_support.cpp.o\x1b[0m\n'}
+[6.410479] (loader_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/loader_interfaces/msg/target_detection_array__type_support.cpp.o\x1b[0m\n'}
+[6.418295] (-) TimerEvent: {}
+[6.506388] (loader_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[1m\x1b[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.518418] (-) TimerEvent: {}
+[6.558753] (loader_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/loader_interfaces/msg/detail/target_detection__type_support.cpp.o\x1b[0m\n'}
+[6.603502] (loader_interfaces) StdoutLine: {'line': b'[ 46%] Built target loader_interfaces__rosidl_typesupport_c\n'}
+[6.618512] (-) TimerEvent: {}
+[6.639125] (loader_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/loader_interfaces/msg/detail/target_detection__type_support_c.cpp.o\x1b[0m\n'}
+[6.674453] (loader_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/loader_interfaces/msg/detail/target_detection_array__type_support.c.o\x1b[0m\n'}
+[6.676586] (loader_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/loader_interfaces/msg/detail/target_detection__type_support.c.o\x1b[0m\n'}
+[6.718621] (-) TimerEvent: {}
+[6.741782] (loader_interfaces) StdoutLine: {'line': b'[ 55%] \x1b[1m\x1b[32mLinking C shared library libloader_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.787296] (loader_interfaces) StdoutLine: {'line': b'[ 55%] Built target loader_interfaces__rosidl_typesupport_introspection_c\n'}
+[6.818739] (-) TimerEvent: {}
+[6.919054] (-) TimerEvent: {}
+[7.019323] (-) TimerEvent: {}
+[7.119645] (-) TimerEvent: {}
+[7.219967] (-) TimerEvent: {}
+[7.301861] (loader_interfaces) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/loader_interfaces/msg/target_detection_array__type_support.cpp.o\x1b[0m\n'}
+[7.320079] (-) TimerEvent: {}
+[7.401961] (loader_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/loader_interfaces/msg/detail/target_detection_array__type_support.cpp.o\x1b[0m\n'}
+[7.420180] (-) TimerEvent: {}
+[7.520500] (-) TimerEvent: {}
+[7.620794] (-) TimerEvent: {}
+[7.648626] (loader_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/loader_interfaces/msg/detail/target_detection_array__type_support_c.cpp.o\x1b[0m\n'}
+[7.720902] (-) TimerEvent: {}
+[7.821197] (-) TimerEvent: {}
+[7.921475] (-) TimerEvent: {}
+[7.990655] (loader_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[1m\x1b[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.021629] (-) TimerEvent: {}
+[8.068013] (loader_interfaces) StdoutLine: {'line': b'[ 64%] Built target loader_interfaces__rosidl_typesupport_cpp\n'}
+[8.121739] (-) TimerEvent: {}
+[8.215047] (loader_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[1m\x1b[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[8.221860] (-) TimerEvent: {}
+[8.322136] (-) TimerEvent: {}
+[8.326489] (loader_interfaces) StdoutLine: {'line': b'[ 66%] Built target loader_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[8.422265] (-) TimerEvent: {}
+[8.502705] (loader_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[1m\x1b[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.522389] (-) TimerEvent: {}
+[8.607062] (loader_interfaces) StdoutLine: {'line': b'[ 68%] Built target loader_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[8.619978] (loader_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[1m\x1b[34mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.622462] (-) TimerEvent: {}
+[8.722674] (-) TimerEvent: {}
+[8.822910] (-) TimerEvent: {}
+[8.923142] (-) TimerEvent: {}
+[9.023401] (-) TimerEvent: {}
+[9.123650] (-) TimerEvent: {}
+[9.127010] (loader_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/loader_interfaces/msg/detail/dds_fastrtps/target_detection__type_support.cpp.o\x1b[0m\n'}
+[9.127345] (loader_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/loader_interfaces/msg/detail/dds_fastrtps/target_detection_array__type_support.cpp.o\x1b[0m\n'}
+[9.223739] (-) TimerEvent: {}
+[9.324025] (-) TimerEvent: {}
+[9.424550] (-) TimerEvent: {}
+[9.524792] (-) TimerEvent: {}
+[9.625060] (-) TimerEvent: {}
+[9.725377] (-) TimerEvent: {}
+[9.825720] (-) TimerEvent: {}
+[9.926049] (-) TimerEvent: {}
+[10.026410] (-) TimerEvent: {}
+[10.126724] (-) TimerEvent: {}
+[10.146786] (loader_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[1m\x1b[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[10.226843] (-) TimerEvent: {}
+[10.261276] (loader_interfaces) StdoutLine: {'line': b'[ 77%] Built target loader_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[10.287439] (loader_interfaces) StdoutLine: {'line': b'[ 77%] Built target loader_interfaces\n'}
+[10.316578] (loader_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[1m\x1b[34mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[10.326952] (-) TimerEvent: {}
+[10.427204] (-) TimerEvent: {}
+[10.527505] (-) TimerEvent: {}
+[10.627867] (-) TimerEvent: {}
+[10.728313] (-) TimerEvent: {}
+[10.828649] (-) TimerEvent: {}
+[10.928914] (-) TimerEvent: {}
+[10.966977] (loader_interfaces) StdoutLine: {'line': b'[ 80%] Built target loader_interfaces__py\n'}
+[10.992391] (loader_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_py.dir/rosidl_generator_py/loader_interfaces/msg/_target_detection_s.c.o\x1b[0m\n'}
+[10.992848] (loader_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_py.dir/rosidl_generator_py/loader_interfaces/msg/_target_detection_array_s.c.o\x1b[0m\n'}
+[11.005430] (loader_interfaces) StdoutLine: {'line': b'[ 84%] Built target ament_cmake_python_sync_loader_interfaces\n'}
+[11.029445] (-) TimerEvent: {}
+[11.129752] (-) TimerEvent: {}
+[11.230059] (-) TimerEvent: {}
+[11.273258] (loader_interfaces) StdoutLine: {'line': b'[ 86%] \x1b[1m\x1b[32mLinking C shared library libloader_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[11.330175] (-) TimerEvent: {}
+[11.339171] (loader_interfaces) StdoutLine: {'line': b'[ 86%] Built target loader_interfaces__rosidl_generator_py\n'}
+[11.366284] (loader_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[11.366549] (loader_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[11.367598] (loader_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/loader_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[11.381475] (loader_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[11.430266] (-) TimerEvent: {}
+[11.434816] (loader_interfaces) StdoutLine: {'line': b'creating loader_interfaces.egg-info\n'}
+[11.435132] (loader_interfaces) StdoutLine: {'line': b'writing loader_interfaces.egg-info/PKG-INFO\n'}
+[11.435591] (loader_interfaces) StdoutLine: {'line': b'writing dependency_links to loader_interfaces.egg-info/dependency_links.txt\n'}
+[11.436010] (loader_interfaces) StdoutLine: {'line': b'writing top-level names to loader_interfaces.egg-info/top_level.txt\n'}
+[11.436222] (loader_interfaces) StdoutLine: {'line': b"writing manifest file 'loader_interfaces.egg-info/SOURCES.txt'\n"}
+[11.528846] (loader_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[11.530475] (-) TimerEvent: {}
+[11.538761] (loader_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[11.551058] (loader_interfaces) StdoutLine: {'line': b"reading manifest file 'loader_interfaces.egg-info/SOURCES.txt'\n"}
+[11.552157] (loader_interfaces) StdoutLine: {'line': b"writing manifest file 'loader_interfaces.egg-info/SOURCES.txt'\n"}
+[11.569759] (loader_interfaces) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.582412] (loader_interfaces) StdoutLine: {'line': b'[100%] Built target loader_interfaces_s__rosidl_typesupport_c\n'}
+[11.591806] (loader_interfaces) StdoutLine: {'line': b'[100%] Built target loader_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[11.616346] (loader_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_loader_interfaces_egg\n'}
+[11.619381] (loader_interfaces) StdoutLine: {'line': b'[100%] Built target loader_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[11.630606] (-) TimerEvent: {}
+[11.637434] (loader_interfaces) CommandEnded: {'returncode': 0}
+[11.638387] (loader_interfaces) JobProgress: {'identifier': 'loader_interfaces', 'progress': 'install'}
+[11.651190] (loader_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces'], 'cwd': '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', 'env': OrderedDict({'VSCODE_CWD': '/home/ongasp', 'KDE_FULL_SESSION': 'true', 'SNAP_INSTANCE_KEY': '', 'USER': 'ongasp', 'PAM_KWALLET5_LOGIN': '/run/user/1000/kwallet5.socket', 'SNAP_COMMON': '/var/snap/antigravity-ide-snap/common', 'ANTIGRAVITY_SOURCE_METADATA': '{"tool":{"conversationId":"1f67f2f9-a85d-461c-a9dc-8d1b32dca2c0","stepIndex":55,"toolCall":{"id":"call_1044952","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"bash -c \'source /opt/ros/lyrical/setup.bash \\\\u0026\\\\u0026 cd \\\\\\"/home/ongasp/Desktop/Object Detection/ros2_ws\\\\\\" \\\\u0026\\\\u0026 colcon build --packages-select loader_interfaces\'\\",\\"Cwd\\":\\"/home/ongasp/Desktop/Object Detection/ros2_ws\\",\\"WaitMsBeforeAsync\\":10000,\\"toolAction\\":\\"Building loader_interfaces package\\",\\"toolSummary\\":\\"Build loader_interfaces with colcon\\"}","thinkingSignature":"EqsCCqgCAWkUfRM3N4ePpl0r7l45qBzDQoPcUVxJ37gq4uVMXO2FWQidT7ON3bDWOrKRXIKEb+MCK6hUy9vTocN9KHn3efLy1/c5k1tUMr/RTVcjuVIhDKWT7OeuhjTJvN0sM+On0pjig5GSAnvzmYte0kv4TOB2N/Rp6cbpp9FWC/bIcpXtUdhce8td7Dl3uGlWw/JwEdq9ZqVoWmHE8Ib6dA6xxB65KWLU/TdIsMNXBATB0zNCzLI2i8ehQA53hy6JzDLAWlvCbf5Uxi2Hj5TUv2jnEwcA4JAVERuw8KsNKLp26cnALKie1PFTmsWnqEoxMTiqRWWQlzziNoJYl4OGUCBLL/J7uI/k/gyMu5s8I1onVFm1hA0zfvZDbtFLOVHe+o0M00/lJ+/u660=","originalName":"run_command"}}}', 'LC_TIME': 'en_CA.UTF-8', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-ca","resolvedLanguage":"en","defaultMessagesFile":"/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'wayland', 'ANTIGRAVITY_AGENTAPI_EXE': '/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app/extensions/antigravity/bin/language_server_linux_x64', 'SNAP_UID': '1000', 'QT_WAYLAND_RECONNECT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/ongasp', 'CHROME_DESKTOP': 'antigravity-ide.desktop', 'SNAP_LIBRARY_PATH': '/var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32', 'KDE_APPLICATIONS_AS_SCOPE': '1', 'OLDPWD': '/home/ongasp/Desktop/Object Detection/ros2_ws', 'DESKTOP_SESSION': 'plasma', 'SNAP_USER_DATA': '/home/ongasp/snap/antigravity-ide-snap/6', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-0490ff41-1.10-main.sock', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_RC_FILES': '/etc/gtk/gtkrc:/home/ongasp/.gtkrc:/home/ongasp/.config/gtkrc', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'KDE_SESSION_VERSION': '6', 'PAGER': 'cat', 'LC_MONETARY': 'en_CA.UTF-8', 'MANAGERPID': '1774', 'ANTIGRAVITY_SAFECLIS_SOURCE': '/home/ongasp/.gemini/antigravity-ide/bin/safeclis/src', 'SYSTEMD_EXEC_PID': '2223', 'SSH_ASKPASS': '/usr/bin/ksshaskpass', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'SNAP_REVISION': '6', 'ANTIGRAVITY_AGENT': '1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'XKB_DEFAULT_LAYOUT': 'us', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'ongasp', 'SNAP_CONTEXT': 'rqC28_xfMbxxoxGu-pf6ceXeCVmr3NfYmnNoG7mCN-G3IoZK6WsD', 'MANAGERPIDFDID': '12447', 'JOURNAL_STREAM': '10:24970', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/plasma-plasmashell.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'SNAP_VERSION': '2.5.5', 'TERM': 'dumb', 'XDG_SESSION_ID': '5', 'SNAP_INSTANCE_NAME': 'antigravity-ide-snap', 'FC_FONTATIONS': '1', 'GTK2_RC_FILES': '/etc/gtk-2.0/gtkrc:/home/ongasp/.gtkrc-2.0:/home/ongasp/.config/gtkrc-2.0', 'ANTIGRAVITY_LS_VERSION': 'ide-2.4.5', 'ANTIGRAVITY_EDITOR_APP_ROOT': '/snap/antigravity-ide-snap/6/usr/share/antigravity-ide/resources/app', 'PATH': '/opt/ros/lyrical/bin:/home/ongasp/.gemini/antigravity-ide/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/kdep03:@/tmp/.ICE-unix/2185,unix/kdep03:/tmp/.ICE-unix/2185', 'INVOCATION_ID': '7664c59045da4c63b8f0f4aad18dc870', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session1', 'XDG_MENU_PREFIX': 'plasma-', 'LC_ADDRESS': 'en_CA.UTF-8', 'BAMF_DESKTOP_FILE_HINT': '/snap/antigravity-ide-snap/6/meta/gui/antigravity-ide.desktop', 'XKB_DEFAULT_MODEL': 'pc105', 'SNAP_DATA': '/var/snap/antigravity-ide-snap/6', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'ICEAUTHORITY': '/run/user/1000/iceauth_HxuJGA', 'SSH_ASKPASS_REQUIRE': 'prefer', 'DISPLAY': ':0', 'LANG': 'en_CA.UTF-8', 'XDG_CURRENT_DESKTOP': 'KDE', 'ANTIGRAVITY_CONVERSATION_ID': '1f67f2f9-a85d-461c-a9dc-8d1b32dca2c0', 'LC_TELEPHONE': 'en_CA.UTF-8', 'XDG_SESSION_DESKTOP': 'KDE', 'XAUTHORITY': '/run/user/1000/xauth_BZWgkM', 'SNAP_USER_COMMON': '/home/ongasp/snap/antigravity-ide-snap/common', 'SSH_AUTH_SOCK': '/run/user/1000/openssh_agent', 'SNAP_ARCH': 'amd64', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'SNAP_COOKIE': 'rqC28_xfMbxxoxGu-pf6ceXeCVmr3NfYmnNoG7mCN-G3IoZK6WsD', 'SHELL': '/bin/bash', 'ANTIGRAVITY_LS_ADDRESS': 'localhost:34823', 'LC_NAME': 'en_CA.UTF-8', 'QT_ACCESSIBILITY': '1', 'SNAP_REEXEC': '', '_JAVA_AWT_WM_NONREPARENTING': '1', 'SNAP_NAME': 'antigravity-ide-snap', 'LC_MEASUREMENT': 'en_CA.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'en_CA.UTF-8', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'XDG_VTNR': '2', 'ANTIGRAVITY_TRAJECTORY_ID': '77d17c8e-c1ca-4d7a-8051-02df52c8d267', 'PWD': '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/home/ongasp/.config/kdedefaults:/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings', 'SNAP_REAL_HOME': '/home/ongasp', 'VSCODE_CODE_CACHE_PATH': '/home/ongasp/.config/Antigravity IDE/CachedData/ecfbad74d93962fc8ca485d93ab9b4f3d4cb6cf8', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SNAP_EUID': '1000', 'PYTHONPATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'SNAP': '/snap/antigravity-ide-snap/6', 'LC_NUMERIC': 'en_CA.UTF-8', 'LC_PAPER': 'en_CA.UTF-8', 'KDE_SESSION_UID': '1000', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'ANTIGRAVITY_CSRF_TOKEN': '8b7cfd38-01c3-40f8-9b89-9b0f19997ec9', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/opt/ros/lyrical', 'VSCODE_PID': '7351'}), 'shell': False}
+[11.662564] (loader_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.662826] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/rosidl_interfaces/loader_interfaces\n'}
+[11.663166] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetection.json\n'}
+[11.663459] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetectionArray.json\n'}
+[11.663669] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces\n'}
+[11.663891] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg\n'}
+[11.664143] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection_array.h\n'}
+[11.664408] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[11.664620] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection.h\n'}
+[11.664779] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail\n'}
+[11.664890] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.h\n'}
+[11.664974] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__struct.h\n'}
+[11.665089] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__functions.c\n'}
+[11.665197] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__functions.h\n'}
+[11.665334] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.h\n'}
+[11.665514] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__description.c\n'}
+[11.665719] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__functions.c\n'}
+[11.665890] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__description.c\n'}
+[11.666060] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.c\n'}
+[11.666224] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__struct.h\n'}
+[11.666354] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__functions.h\n'}
+[11.666583] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.c\n'}
+[11.666796] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/library_path.sh\n'}
+[11.666983] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/library_path.dsv\n'}
+[11.667289] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_c.so\n'}
+[11.668298] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_c.so" to ""\n'}
+[11.668423] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces\n'}
+[11.668577] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg\n'}
+[11.668703] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[11.668829] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail\n'}
+[11.668955] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_fastrtps_c.h\n'}
+[11.669160] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_fastrtps_c.h\n'}
+[11.669349] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[11.670207] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[11.670362] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces\n'}
+[11.670465] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg\n'}
+[11.670585] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection_array.hpp\n'}
+[11.670714] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[11.670939] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail\n'}
+[11.671081] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__struct.hpp\n'}
+[11.671312] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__struct.hpp\n'}
+[11.671537] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__traits.hpp\n'}
+[11.671737] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.hpp\n'}
+[11.671878] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.hpp\n'}
+[11.672088] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__traits.hpp\n'}
+[11.672246] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__builder.hpp\n'}
+[11.672389] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__builder.hpp\n'}
+[11.672559] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection.hpp\n'}
+[11.672747] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces\n'}
+[11.672862] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg\n'}
+[11.672967] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[11.673066] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail\n'}
+[11.673195] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[11.673364] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/dds_fastrtps\n'}
+[11.673555] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[11.673709] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[11.674679] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[11.674858] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces\n'}
+[11.674990] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg\n'}
+[11.675073] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[11.675187] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail\n'}
+[11.675286] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_introspection_c.h\n'}
+[11.675514] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_introspection_c.h\n'}
+[11.675735] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.c\n'}
+[11.676026] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.c\n'}
+[11.676335] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[11.677125] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[11.677297] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_c.so\n'}
+[11.677993] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[11.678223] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces\n'}
+[11.678375] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg\n'}
+[11.678520] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail\n'}
+[11.678611] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.cpp\n'}
+[11.678770] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[11.678930] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.cpp\n'}
+[11.679101] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[11.679427] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[11.680347] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[11.680725] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_cpp.so\n'}
+[11.681263] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[11.681475] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/pythonpath.sh\n'}
+[11.681654] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/pythonpath.dsv\n'}
+[11.682106] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[11.682763] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[11.682942] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[11.683666] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[11.683884] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so\n'}
+[11.684381] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[11.684612] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_py.so\n'}
+[11.685108] (loader_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_py.so" to ""\n'}
+[11.685325] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust\n'}
+[11.685489] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/build.rs\n'}
+[11.685702] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src\n'}
+[11.685847] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/msg\n'}
+[11.686006] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/msg/rmw.rs\n'}
+[11.686202] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/lib.rs\n'}
+[11.686449] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/msg.rs\n'}
+[11.686642] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/Cargo.toml\n'}
+[11.686804] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetection.idl\n'}
+[11.687000] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetectionArray.idl\n'}
+[11.687211] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetection.msg\n'}
+[11.687355] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetectionArray.msg\n'}
+[11.687563] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/package_run_dependencies/loader_interfaces\n'}
+[11.687737] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/parent_prefix_path/loader_interfaces\n'}
+[11.687967] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/ament_prefix_path.sh\n'}
+[11.688206] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/ament_prefix_path.dsv\n'}
+[11.688441] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/path.sh\n'}
+[11.688674] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/path.dsv\n'}
+[11.688853] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.bash\n'}
+[11.689002] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.fish\n'}
+[11.689187] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.sh\n'}
+[11.689356] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.zsh\n'}
+[11.689557] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.dsv\n'}
+[11.689734] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/package.dsv\n'}
+[11.689935] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/packages/loader_interfaces\n'}
+[11.690197] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_cExport.cmake\n'}
+[11.690377] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[11.690663] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[11.690898] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[11.691139] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_cppExport.cmake\n'}
+[11.691342] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[11.691643] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[11.691840] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[11.692037] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[11.692254] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[11.692529] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[11.692730] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[11.692940] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[11.693170] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[11.693369] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[11.693651] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_pyExport.cmake\n'}
+[11.693826] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[11.694104] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info\n'}
+[11.694293] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/PKG-INFO\n'}
+[11.694484] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/SOURCES.txt\n'}
+[11.694801] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/top_level.txt\n'}
+[11.695123] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/dependency_links.txt\n'}
+[11.695536] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces\n'}
+[11.695765] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg\n'}
+[11.696015] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_array.py\n'}
+[11.696258] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/__init__.py\n'}
+[11.696514] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection.py\n'}
+[11.696759] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_array_s.c\n'}
+[11.697050] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_s.c\n'}
+[11.697300] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[11.697525] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[11.697726] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/py.typed\n'}
+[11.697982] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[11.698196] (loader_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so\n'}
+[11.698382] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/__init__.py\n'}
+[11.698606] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[11.698764] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[11.730773] (-) TimerEvent: {}
+[11.777733] (loader_interfaces) StdoutLine: {'line': b"Listing '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces'...\n"}
+[11.777917] (loader_interfaces) StdoutLine: {'line': b"Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/__init__.py'...\n"}
+[11.778055] (loader_interfaces) StdoutLine: {'line': b"Listing '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg'...\n"}
+[11.778171] (loader_interfaces) StdoutLine: {'line': b"Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/__init__.py'...\n"}
+[11.778285] (loader_interfaces) StdoutLine: {'line': b"Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection.py'...\n"}
+[11.778415] (loader_interfaces) StdoutLine: {'line': b"Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_array.py'...\n"}
+[11.787604] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[11.788008] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[11.788245] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[11.788457] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[11.788746] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[11.788961] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[11.789227] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[11.789500] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[11.789717] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfacesConfig.cmake\n'}
+[11.789940] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfacesConfig-version.cmake\n'}
+[11.790198] (loader_interfaces) StdoutLine: {'line': b'-- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/package.xml\n'}
+[11.793872] (loader_interfaces) CommandEnded: {'returncode': 0}
+[11.830860] (-) TimerEvent: {}
+[11.839888] (loader_interfaces) JobEnded: {'identifier': 'loader_interfaces', 'rc': 0}
+[11.841637] (-) EventReactorShutdown: {}

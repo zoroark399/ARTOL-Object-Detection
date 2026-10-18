@@ -1,0 +1,7 @@
+{
+  "package_name": "loader_interfaces",
+  "non_idl_tuples": [
+    "/home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces:msg/TargetDetection.msg",
+    "/home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces:msg/TargetDetectionArray.msg"
+  ]
+}

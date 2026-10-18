@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from loader_interfaces/msg/TargetDetection.msg
+// generated code does not contain a copyright notice
+
+
+module loader_interfaces {
+  module msg {
+    typedef int32 int32__4[4];
+    @verbatim (language="comment", text=
+      "Identified object category (e.g., \"ore_pile\", \"hazard\", \"hopper_intake\")")
+    struct TargetDetection {
+      string class_name;
+
+      @verbatim (language="comment", text=
+        "2D pixel coordinates of the detection: [x_min, y_min, x_max, y_max]")
+      int32__4 bounding_box;
+
+      @verbatim (language="comment", text=
+        "Calculated average depth across the bounding box (in meters)")
+      float distance;
+
+      @verbatim (language="comment", text=
+        "Detection probability / confidence score")
+      @unit (value="0.0 - 1.0")
+      float confidence;
+    };
+  };
+};

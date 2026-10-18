@@ -1,0 +1,1 @@
+/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/ament_cmake_core/loader_interfacesConfig-version.cmake

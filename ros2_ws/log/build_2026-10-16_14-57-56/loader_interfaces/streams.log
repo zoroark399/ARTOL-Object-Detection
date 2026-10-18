@@ -1,0 +1,283 @@
+[0.023s] Invoking command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces -DCMAKE_INSTALL_PREFIX=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces
+[0.077s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.077s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.077s]   CMake.
+[0.077s] 
+[0.077s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.077s]   to tell CMake that the project requires at least <min> but has been updated
+[0.077s]   to work with policies introduced by <max> or earlier.
+[0.078s] 
+[0.078s] 
+[0.205s] -- The C compiler identification is GNU 15.2.0
+[0.429s] -- The CXX compiler identification is GNU 15.2.0
+[0.448s] -- Detecting C compiler ABI info
+[0.594s] -- Detecting C compiler ABI info - done
+[0.625s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.626s] -- Detecting C compile features
+[0.626s] -- Detecting C compile features - done
+[0.649s] -- Detecting CXX compiler ABI info
+[0.774s] -- Detecting CXX compiler ABI info - done
+[0.796s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.796s] -- Detecting CXX compile features
+[0.797s] -- Detecting CXX compile features - done
+[0.827s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.304s] -- Found std_msgs: 5.9.3 (/opt/ros/lyrical/share/std_msgs/cmake)
+[1.388s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[1.408s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[1.451s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.483s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.548s] -- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)
+[1.577s] -- Found rosidl_adapter: 5.2.1 (/opt/ros/lyrical/share/rosidl_adapter/cmake)
+[1.745s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[3.326s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.718s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.394s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed
+[4.479s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[4.506s] -- Configuring done (4.4s)
+[4.597s] -- Generating done (0.1s)
+[4.633s] -- Build files have been written to: /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces
+[4.646s] Invoked command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces -DCMAKE_INSTALL_PREFIX=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces
+[4.648s] Invoking command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces -- -j8 -l8
+[4.714s] [  2%] [1m[34mGenerating type hashes for ROS interfaces[0m
+[4.716s] [  4%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[5.091s] [  4%] Built target loader_interfaces__rosidl_generator_type_description
+[5.109s] [  6%] [1m[34mGenerating C code for ROS interfaces[0m
+[5.129s] [  8%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[5.136s] [  8%] Built target loader_interfaces__rs
+[5.669s] [  8%] Built target loader_interfaces__cpp
+[5.746s] [ 11%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection_array__type_support.c.o[0m
+[5.746s] [ 13%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection_array__functions.c.o[0m
+[5.747s] [ 15%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection__functions.c.o[0m
+[5.748s] [ 17%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection__description.c.o[0m
+[5.749s] [ 20%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection__type_support.c.o[0m
+[5.749s] [ 22%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_c.dir/rosidl_generator_c/loader_interfaces/msg/detail/target_detection_array__description.c.o[0m
+[5.852s] [ 24%] [1m[32mLinking C shared library libloader_interfaces__rosidl_generator_c.so[0m
+[5.904s] [ 24%] Built target loader_interfaces__rosidl_generator_c
+[5.919s] [ 26%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[5.919s] [ 28%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.920s] [ 31%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[5.923s] [ 33%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[5.924s] [ 35%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[6.352s] [ 37%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/loader_interfaces/msg/target_detection__type_support.cpp.o[0m
+[6.410s] [ 40%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/loader_interfaces/msg/target_detection__type_support.cpp.o[0m
+[6.410s] [ 42%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/loader_interfaces/msg/target_detection_array__type_support.cpp.o[0m
+[6.506s] [ 44%] [1m[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_c.so[0m
+[6.558s] [ 46%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/loader_interfaces/msg/detail/target_detection__type_support.cpp.o[0m
+[6.603s] [ 46%] Built target loader_interfaces__rosidl_typesupport_c
+[6.638s] [ 48%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/loader_interfaces/msg/detail/target_detection__type_support_c.cpp.o[0m
+[6.674s] [ 51%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/loader_interfaces/msg/detail/target_detection_array__type_support.c.o[0m
+[6.676s] [ 53%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/loader_interfaces/msg/detail/target_detection__type_support.c.o[0m
+[6.741s] [ 55%] [1m[32mLinking C shared library libloader_interfaces__rosidl_typesupport_introspection_c.so[0m
+[6.787s] [ 55%] Built target loader_interfaces__rosidl_typesupport_introspection_c
+[7.301s] [ 57%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/loader_interfaces/msg/target_detection_array__type_support.cpp.o[0m
+[7.401s] [ 60%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/loader_interfaces/msg/detail/target_detection_array__type_support.cpp.o[0m
+[7.648s] [ 62%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/loader_interfaces/msg/detail/target_detection_array__type_support_c.cpp.o[0m
+[7.990s] [ 64%] [1m[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_cpp.so[0m
+[8.067s] [ 64%] Built target loader_interfaces__rosidl_typesupport_cpp
+[8.214s] [ 66%] [1m[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[8.326s] [ 66%] Built target loader_interfaces__rosidl_typesupport_introspection_cpp
+[8.502s] [ 68%] [1m[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[8.606s] [ 68%] Built target loader_interfaces__rosidl_typesupport_fastrtps_c
+[8.619s] [ 71%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[9.126s] [ 73%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/loader_interfaces/msg/detail/dds_fastrtps/target_detection__type_support.cpp.o[0m
+[9.127s] [ 75%] [32mBuilding CXX object CMakeFiles/loader_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/loader_interfaces/msg/detail/dds_fastrtps/target_detection_array__type_support.cpp.o[0m
+[10.146s] [ 77%] [1m[32mLinking CXX shared library libloader_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[10.261s] [ 77%] Built target loader_interfaces__rosidl_typesupport_fastrtps_cpp
+[10.287s] [ 77%] Built target loader_interfaces
+[10.316s] [ 80%] [1m[34mGenerating Python code for ROS interfaces[0m
+[10.966s] [ 80%] Built target loader_interfaces__py
+[10.992s] [ 82%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_py.dir/rosidl_generator_py/loader_interfaces/msg/_target_detection_s.c.o[0m
+[10.992s] [ 84%] [32mBuilding C object CMakeFiles/loader_interfaces__rosidl_generator_py.dir/rosidl_generator_py/loader_interfaces/msg/_target_detection_array_s.c.o[0m
+[11.005s] [ 84%] Built target ament_cmake_python_sync_loader_interfaces
+[11.273s] [ 86%] [1m[32mLinking C shared library libloader_interfaces__rosidl_generator_py.so[0m
+[11.338s] [ 86%] Built target loader_interfaces__rosidl_generator_py
+[11.366s] [ 91%] [32mBuilding C object CMakeFiles/loader_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[11.366s] [ 91%] [32mBuilding C object CMakeFiles/loader_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[11.367s] [ 93%] [32mBuilding C object CMakeFiles/loader_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[11.381s] running egg_info
+[11.434s] creating loader_interfaces.egg-info
+[11.434s] writing loader_interfaces.egg-info/PKG-INFO
+[11.435s] writing dependency_links to loader_interfaces.egg-info/dependency_links.txt
+[11.435s] writing top-level names to loader_interfaces.egg-info/top_level.txt
+[11.435s] writing manifest file 'loader_interfaces.egg-info/SOURCES.txt'
+[11.528s] [ 95%] [1m[32mLinking C shared module rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so[0m
+[11.538s] [ 97%] [1m[32mLinking C shared module rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[11.550s] reading manifest file 'loader_interfaces.egg-info/SOURCES.txt'
+[11.551s] writing manifest file 'loader_interfaces.egg-info/SOURCES.txt'
+[11.569s] [100%] [1m[32mLinking C shared module rosidl_generator_py/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[11.582s] [100%] Built target loader_interfaces_s__rosidl_typesupport_c
+[11.591s] [100%] Built target loader_interfaces_s__rosidl_typesupport_fastrtps_c
+[11.616s] [100%] Built target ament_cmake_python_build_loader_interfaces_egg
+[11.619s] [100%] Built target loader_interfaces_s__rosidl_typesupport_introspection_c
+[11.637s] Invoked command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces -- -j8 -l8
+[11.651s] Invoking command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces
+[11.662s] -- Install configuration: ""
+[11.662s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/rosidl_interfaces/loader_interfaces
+[11.663s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetection.json
+[11.663s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetectionArray.json
+[11.663s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces
+[11.663s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg
+[11.663s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection_array.h
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_generator_c__visibility_control.h
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection.h
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.h
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__struct.h
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__functions.c
+[11.664s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__functions.h
+[11.665s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.h
+[11.665s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__description.c
+[11.665s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__functions.c
+[11.665s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__description.c
+[11.665s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.c
+[11.665s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__struct.h
+[11.666s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__functions.h
+[11.666s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.c
+[11.666s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/library_path.sh
+[11.666s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/library_path.dsv
+[11.667s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_c.so
+[11.668s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_c.so" to ""
+[11.668s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces
+[11.668s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg
+[11.668s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[11.668s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail
+[11.668s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_fastrtps_c.h
+[11.668s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_fastrtps_c.h
+[11.669s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_c.so
+[11.669s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[11.670s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces
+[11.670s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg
+[11.670s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection_array.hpp
+[11.670s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[11.670s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail
+[11.670s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__struct.hpp
+[11.671s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__struct.hpp
+[11.671s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__traits.hpp
+[11.671s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.hpp
+[11.671s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.hpp
+[11.671s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__traits.hpp
+[11.671s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__builder.hpp
+[11.672s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__builder.hpp
+[11.672s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/target_detection.hpp
+[11.672s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces
+[11.672s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg
+[11.672s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[11.672s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail
+[11.672s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_fastrtps_cpp.hpp
+[11.673s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/dds_fastrtps
+[11.673s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_fastrtps_cpp.hpp
+[11.673s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[11.674s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[11.674s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces
+[11.674s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg
+[11.674s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[11.674s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail
+[11.674s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_introspection_c.h
+[11.675s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_introspection_c.h
+[11.675s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.c
+[11.675s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.c
+[11.676s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_c.so
+[11.676s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[11.677s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_c.so
+[11.677s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_c.so" to ""
+[11.677s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces
+[11.678s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg
+[11.678s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail
+[11.678s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__type_support.cpp
+[11.678s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__rosidl_typesupport_introspection_cpp.hpp
+[11.678s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection_array__type_support.cpp
+[11.678s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/include/loader_interfaces/loader_interfaces/msg/detail/target_detection__rosidl_typesupport_introspection_cpp.hpp
+[11.679s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_cpp.so
+[11.680s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[11.680s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_cpp.so
+[11.681s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_typesupport_cpp.so" to ""
+[11.681s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/pythonpath.sh
+[11.681s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/pythonpath.dsv
+[11.681s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[11.682s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[11.682s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so
+[11.683s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[11.683s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so
+[11.684s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so" to ""
+[11.684s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_py.so
+[11.684s] -- Set non-toolchain portion of runtime path of "/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/libloader_interfaces__rosidl_generator_py.so" to ""
+[11.685s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust
+[11.685s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/build.rs
+[11.685s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src
+[11.685s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/msg
+[11.685s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/msg/rmw.rs
+[11.685s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/lib.rs
+[11.686s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/src/msg.rs
+[11.686s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/rust/Cargo.toml
+[11.686s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetection.idl
+[11.686s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetectionArray.idl
+[11.686s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetection.msg
+[11.687s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/msg/TargetDetectionArray.msg
+[11.687s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/package_run_dependencies/loader_interfaces
+[11.687s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/parent_prefix_path/loader_interfaces
+[11.687s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/ament_prefix_path.sh
+[11.687s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/ament_prefix_path.dsv
+[11.688s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/path.sh
+[11.688s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/environment/path.dsv
+[11.688s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.bash
+[11.688s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.fish
+[11.688s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.sh
+[11.689s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.zsh
+[11.689s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/local_setup.dsv
+[11.689s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/package.dsv
+[11.689s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/ament_index/resource_index/packages/loader_interfaces
+[11.689s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_cExport.cmake
+[11.690s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_cExport-noconfig.cmake
+[11.690s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[11.690s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[11.690s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_cppExport.cmake
+[11.691s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[11.691s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[11.691s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[11.691s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[11.691s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cExport.cmake
+[11.692s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[11.692s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[11.692s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[11.692s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cppExport.cmake
+[11.693s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[11.693s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_pyExport.cmake
+[11.693s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/export_loader_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[11.693s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info
+[11.694s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/PKG-INFO
+[11.694s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/SOURCES.txt
+[11.694s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/top_level.txt
+[11.694s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces-1.0.0-py3.14.egg-info/dependency_links.txt
+[11.695s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces
+[11.695s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg
+[11.695s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_array.py
+[11.696s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/__init__.py
+[11.696s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection.py
+[11.696s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_array_s.c
+[11.696s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_s.c
+[11.697s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_introspection_c.so
+[11.697s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[11.697s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/py.typed
+[11.697s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_c.c
+[11.697s] -- Up-to-date: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/loader_interfaces_s__rosidl_typesupport_c.so
+[11.698s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/__init__.py
+[11.698s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[11.698s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/_loader_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[11.777s] Listing '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces'...
+[11.777s] Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/__init__.py'...
+[11.777s] Listing '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg'...
+[11.777s] Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/__init__.py'...
+[11.778s] Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection.py'...
+[11.778s] Compiling '/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages/loader_interfaces/msg/_target_detection_array.py'...
+[11.787s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake-extras.cmake
+[11.787s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[11.788s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[11.788s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[11.788s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[11.788s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[11.789s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[11.789s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[11.789s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfacesConfig.cmake
+[11.789s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/cmake/loader_interfacesConfig-version.cmake
+[11.789s] -- Installing: /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/share/loader_interfaces/package.xml
+[11.793s] Invoked command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces

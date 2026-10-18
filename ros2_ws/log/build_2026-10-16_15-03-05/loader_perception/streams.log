@@ -1,0 +1,19 @@
+[1.507s] Invoking command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception': AMENT_PREFIX_PATH=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/python3.14/site-packages:/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/build --no-deps symlink_data
+[1.949s] running develop
+[2.210s] running egg_info
+[2.238s] writing loader_perception.egg-info/PKG-INFO
+[2.238s] writing dependency_links to loader_perception.egg-info/dependency_links.txt
+[2.239s] writing entry points to loader_perception.egg-info/entry_points.txt
+[2.239s] writing requirements to loader_perception.egg-info/requires.txt
+[2.239s] writing top-level names to loader_perception.egg-info/top_level.txt
+[2.293s] reading manifest file 'loader_perception.egg-info/SOURCES.txt'
+[2.295s] writing manifest file 'loader_perception.egg-info/SOURCES.txt'
+[2.326s] running build_ext
+[2.326s] Creating /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/python3.14/site-packages/loader-perception.egg-link (link to .)
+[2.327s] Installing edge_detector_node script to /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/loader_perception
+[2.327s] Installing loader_vision_node script to /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/loader_perception
+[2.327s] Installing mock_camera_publisher script to /home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/loader_perception
+[2.328s] 
+[2.328s] Installed /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception
+[2.328s] running symlink_data
+[2.380s] Invoked command in '/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception' returned '0': AMENT_PREFIX_PATH=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_perception/lib/python3.14/site-packages:/home/ongasp/Desktop/Object Detection/ros2_ws/install/loader_interfaces/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_perception/build --no-deps symlink_data

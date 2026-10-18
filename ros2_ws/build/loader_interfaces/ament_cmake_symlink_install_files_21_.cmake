@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/ongasp/Desktop/Object Detection/ros2_ws/src/loader_interfaces" FILES "/home/ongasp/Desktop/Object Detection/ros2_ws/build/loader_interfaces/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/loader_interfaces")
